@@ -97,3 +97,7 @@ disco_Gomez
 "Disco 1" 
 "Disco 2" 
 "Disco 3" 
+=======
+OK Computer - Radiohead
+Discovery - Daft Punk
+El madrileño - C. Tangana
