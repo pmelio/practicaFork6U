@@ -1,3 +1,4 @@
+
 Camino de Srrvidumbre
 La Acción Humana
 Harry Potter y la Piedra Filosofal
@@ -78,7 +79,7 @@ El cartel
 La frontera
 =======
 
-"1.Cien a¤os de soledad-Gabriel Garc¡a M rquez"
+"1.Cien a¤os de soledad-Gabriel Garc¡a M rquez"
 "2.1984-George Orwell"
 "3.Harry Potter y la piedra filosofal-JK Rowling"
 
@@ -93,3 +94,7 @@ Libro_Gomez
 "Libro 1" 
 "Libro 2" 
 "Libro 3" 
+=======
+Dune
+El nombre del viento
+Fahrenheit 451
